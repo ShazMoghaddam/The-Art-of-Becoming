@@ -1,0 +1,81 @@
+<!doctype html>
+<!--
+  Source for the README banner and the GitHub social preview.
+  Render both with:  python3 assets/source/render.py
+  Fonts: Gelasio (OFL, a Georgia-compatible serif) and Inter (OFL). Install both locally first.
+-->
+<html lang="en"><head><meta charset="utf-8">
+<title>The Art of Becoming: banner and social preview</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#ccc; }
+  .card { width:1280px; height:640px; position:relative; overflow:hidden; }
+  .serif { font-family:"Gelasio", Georgia, serif; }
+  .sans  { font-family:"Inter", "Helvetica Neue", Arial, sans-serif; }
+
+  /* README banner: contents page */
+  #banner { background:#FBFAF7; color:#1E1E1C; display:flex; }
+  #banner .left { width:480px; padding:84px 40px 0 96px; position:relative; }
+  #banner .left h1 { font-size:60px; line-height:1.04; font-weight:700; letter-spacing:-.02em; }
+  #banner .left .dek { font-size:21px; font-style:italic; color:#55524A; margin-top:24px; line-height:1.4; }
+  #banner .left .by { position:absolute; left:96px; bottom:76px; font-size:19px; color:#4A4740; line-height:1.5; }
+  #banner .left .by b { display:block; font-size:21px; color:#1E1E1C; font-weight:600; }
+  #banner .left .by .medium { color:#1A8917; font-weight:600; }
+  #banner .divider { width:1px; background:#DDD7CB; margin:72px 0; }
+  #banner .right { flex:1; padding:72px 96px 0 64px; }
+  #banner .label { font-size:15px; letter-spacing:.24em; text-transform:uppercase; color:#8A857A; font-weight:600; margin-bottom:18px; }
+  #banner ol { list-style:none; }
+  #banner li { display:flex; align-items:baseline; font-size:27px; padding:12.5px 0; border-bottom:1px solid #ECE7DD; }
+  #banner li .n { width:58px; font-size:21px; font-weight:700; }
+  #banner li .t { white-space:nowrap; }
+  #banner li .lead { flex:1; border-bottom:2px dotted #CFC8BA; margin:0 14px; transform:translateY(-6px); }
+  #banner li .m { font-size:17px; color:#7A756A; white-space:nowrap; }
+
+  /* Social preview: pull quote */
+  #social { background:#111110; color:#F3EFE7; }
+  #social .photo { position:absolute; right:0; top:0; width:560px; height:640px;
+    background:url(../../images/road-motorbike.jpg) 50% 52% / 112% auto no-repeat; filter:grayscale(1); }
+  #social .photo::after { content:""; position:absolute; inset:0;
+    background:linear-gradient(90deg,#111110 0%, rgba(17,17,16,.55) 22%, rgba(17,17,16,0) 55%); }
+  #social .txt { position:absolute; left:100px; top:0; bottom:0; width:720px; display:flex; flex-direction:column; justify-content:center; }
+  #social .mark { font-size:150px; line-height:.6; color:#1A8917; height:70px; }
+  #social blockquote { font-size:62px; line-height:1.14; font-style:italic; letter-spacing:-.01em; }
+  #social .rule { width:72px; height:2px; background:#F3EFE7; opacity:.5; margin:40px 0 26px; }
+  #social .title { font-size:30px; font-weight:700; }
+  #social .meta { font-size:20px; color:#A9A396; margin-top:10px; letter-spacing:.02em; }
+</style></head>
+<body>
+
+<div class="card" id="banner">
+  <div class="left">
+    <h1 class="serif">The Art of<br>Becoming</h1>
+    <div class="dek serif">Personal essays on growth,<br>resilience, and finding<br>your own way</div>
+    <div class="by sans"><b>Shaz Moghaddam</b>Seven essays · 48 min read<br>Published on <span class="medium">Medium</span></div>
+  </div>
+  <div class="divider"></div>
+  <div class="right">
+    <div class="label sans">Contents</div>
+    <ol class="serif">
+      <li><span class="n" style="color:#B4553A">I</span><span class="t">The Art of Becoming</span><span class="lead"></span><span class="m sans">8 min</span></li>
+      <li><span class="n" style="color:#3E7C6B">II</span><span class="t">The Art of Unlearning</span><span class="lead"></span><span class="m sans">5 min</span></li>
+      <li><span class="n" style="color:#C08A2E">III</span><span class="t">Building Resilience</span><span class="lead"></span><span class="m sans">6 min</span></li>
+      <li><span class="n" style="color:#3B5E8C">IV</span><span class="t">The Road Is Always Calling</span><span class="lead"></span><span class="m sans">7 min</span></li>
+      <li><span class="n" style="color:#8C4A6B">V</span><span class="t">One Ear, Two Kids, Fifty Pints</span><span class="lead"></span><span class="m sans">7 min</span></li>
+      <li><span class="n" style="color:#5A6E3A">VI</span><span class="t">Co-Evolving</span><span class="lead"></span><span class="m sans">8 min</span></li>
+      <li><span class="n" style="color:#6B5A48">VII</span><span class="t">The Weight of Enough</span><span class="lead"></span><span class="m sans">7 min</span></li>
+    </ol>
+  </div>
+</div>
+
+<div class="card" id="social">
+  <div class="photo" role="img" aria-label="A motorbike on a woodland road, in black and white"></div>
+  <div class="txt">
+    <div class="mark serif">“</div>
+    <blockquote class="serif">Wisdom is not arrival.<br>It is a way of moving.</blockquote>
+    <div class="rule"></div>
+    <div class="title serif">The Art of Becoming</div>
+    <div class="meta sans">Seven essays by Shaz Moghaddam &nbsp;·&nbsp; on Medium</div>
+  </div>
+</div>
+
+</body></html>

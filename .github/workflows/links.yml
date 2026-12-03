@@ -1,0 +1,32 @@
+# Checks that every link in the README and the essays still works.
+# Runs on every push and pull request, every Monday morning, and on demand.
+name: Check links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Medium and LinkedIn often block automated checkers (403, 429, 999),
+          # so those codes count as "reachable" rather than as broken links.
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept '200..=299,403,429,999'
+            './**/*.md'
+          fail: true
