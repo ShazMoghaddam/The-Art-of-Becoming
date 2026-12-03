@@ -66,7 +66,7 @@ I had no particular plan beyond that first donation.
 
 That was fifty units ago.
 
-Fifty times I've made the appointment, turned up, sat in the chair, and rolled up my sleeve. Each session takes about an hour. A single donation can [help save up to three lives](https://www.blood.co.uk/why-give-blood/how-your-blood-is-used/). I find that genuinely staggering, if I stop to think about it — the idea that something my body produces naturally, and replenishes on its own, could make that kind of difference to someone in a hospital bed somewhere.
+Fifty times I've made the appointment, turned up, sat in the chair, and rolled up my sleeve. Each session takes about an hour. A single donation can [help save up to three lives](https://www.blood.co.uk/why-give-blood/whats-in-your-blood/). I find that genuinely staggering, if I stop to think about it — the idea that something my body produces naturally, and replenishes on its own, could make that kind of difference to someone in a hospital bed somewhere.
 
 I don't say that to make it sound more heroic than it is. It isn't heroic. It's an hour of sitting still a few times a year. Most people could do it. I'm simply one of the people who does.
 
