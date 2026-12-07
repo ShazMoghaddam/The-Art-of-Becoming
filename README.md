@@ -16,7 +16,7 @@
 
 <p align="center"><em>"Wisdom is not arrival. It is a way of moving."</em></p>
 
-<p align="center">Published on <a href="https://medium.com/@shaz.moghaddam"><strong>Medium</strong></a> · May to July 2026</p>
+<p align="center">Published on <a href="https://medium.com/@shaz.moghaddam"><strong>Medium</strong></a> ·  2026</p>
 
 ---
 
